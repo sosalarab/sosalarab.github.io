@@ -205,6 +205,9 @@ html[data-theme="dark"] .shiny-h{--shine-band:#FFFFFF}
 .jsa #about .rw{opacity:.13;filter:blur(3px);transition:opacity .35s ease,filter .35s ease}
 .jsa #about .rw.on{opacity:1;filter:blur(0)}
 @media (prefers-reduced-motion: reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.svc-card .price{font-family:Manrope,sans-serif;font-weight:800;font-size:1.75rem;letter-spacing:-.02em;margin:4px 0 10px}
+.svc-card .price small{font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:600;color:var(--ink-2);letter-spacing:0}
 </style>
 <script>document.documentElement.classList.add('jsa')</script>
 
@@ -216,7 +219,7 @@ html[data-theme="dark"] .shiny-h{--shine-band:#FFFFFF}
 
 <nav><div class="wrap nav-in">
   <a class="logo" href="#">Umar Sosal.</a>
-  <div class="nav-links"><a href="#">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="/cv/">CV</a><a href="#contact">Contact</a></div>
+  <div class="nav-links"><a href="#">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#about">About</a><a href="/cv/">CV</a><a href="#contact">Contact</a></div>
   <div class="nav-right">
     <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
       <svg class="ic sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -225,7 +228,7 @@ html[data-theme="dark"] .shiny-h{--shine-band:#FFFFFF}
     <div class="menu-wrap">
       <button class="burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <div class="mmenu" id="mmenu">
-        <a href="#">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="/cv/">CV</a><a href="#contact">Contact</a>
+        <a href="#">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#about">About</a><a href="/cv/">CV</a><a href="#contact">Contact</a>
       </div>
     </div>
   </div>
@@ -323,6 +326,29 @@ html[data-theme="dark"] .shiny-h{--shine-band:#FFFFFF}
       <div class="scope">Scoped per project, agreed in writing</div>
     </div>
   </div>
+</div></section>
+
+
+<section id="pricing"><div class="wrap">
+  <div class="kicker rv" style="--d:0ms">Pricing</div>
+  <h2 class="rv" style="--d:60ms">Clear prices, agreed before we start.</h2>
+  <div class="svc-grid">
+    <div class="svc-card rv" style="--d:0ms">
+      <h3>Business &amp; Portfolio Websites</h3>
+      <div class="price"><small>From</small> ₦120,000</div>
+      <p class="who">For businesses and professionals who need a proper home online — found on Google, trusted on sight.</p>
+      <ul><li>Design and build, mobile-first</li><li>Contact form and WhatsApp built in</li><li>Handover walkthrough — you are never guessing how it works</li></ul>
+      <div class="scope">Build only — domain and hosting are separate, at cost</div>
+    </div>
+    <div class="svc-card rv" style="--d:60ms">
+      <h3>Online Stores &amp; Custom Web Apps</h3>
+      <div class="price"><small>From</small> ₦400,000</div>
+      <p class="who">For sellers and operations that need a system, not just pages — orders, dashboards, bookings, tracking.</p>
+      <ul><li>Scoped around how your business actually runs</li><li>Built in stages you can open and test</li><li>Logins, records and admin done properly</li></ul>
+      <div class="scope">Scoped per project — fixed quote in writing before work starts</div>
+    </div>
+  </div>
+  <p class="rv" style="--d:120ms;color:var(--ink-2);max-width:62ch;margin-top:var(--s3)">Every project starts with a fixed quote agreed in writing — the price does not move after we start. A 50% deposit starts the work; the rest is due at handover.</p>
 </div></section>
 
 <section id="process"><div class="wrap">
