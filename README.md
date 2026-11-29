@@ -1,40 +1,32 @@
-# Umar Sosal — Portfolio (GitHub Pages version)
+# Umar Sosal — Portfolio
 
-The v3.2 portfolio as a static website for free GitHub Pages hosting.
-Same design and content as the full-stack v3.2 — but no database and no admin:
-GitHub Pages cannot run PHP. The contact form opens WhatsApp with the
-visitor's message pre-written instead of saving to an inbox.
+**Live site: [sosalarab.github.io](https://sosalarab.github.io)**
 
-## Deploy (one time)
+The portfolio of Umar Sosal, a web developer in Kano, Nigeria. Hand-built with plain HTML, CSS and vanilla JavaScript — no framework, no template, no page builder.
 
-1. On github.com, create a **New repository**:
-   - Name it exactly: `sosalarab.github.io` (your own GitHub username)
-   - Set it to **Public**
-   - Do NOT tick "Add a README" — this folder already has everything
-   - Create repository
-2. On the new repo page, click **"uploading an existing file"**.
-3. Drag in the **contents of this folder** (`index.html`,
-   `umar-portfolio-og-light.png`, `.nojekyll`, `README.md`) — the contents,
-   not the folder itself. `index.html` must sit at the top level of the repo.
-   (`.nojekyll` is a hidden file — if you can't see it, that's fine, upload
-   the rest; it only speeds things up.)
-4. Click **Commit changes**.
-5. Go to **Settings → Pages**: under "Build and deployment", Source =
-   **Deploy from a branch**, Branch = **main**, folder = **/ (root)**. Save.
-6. Wait a few minutes, then open `https://sosalarab.github.io`.
+## What's on the site
 
-## After it is live
+- **Work** — DispatchHub (delivery management system), Beep (food-delivery web app), PushCount (push-up counter web app), and this portfolio itself
+- **Services & Pricing** — business and portfolio websites from ₦120,000; online stores and custom web apps from ₦400,000 (build only — domain and hosting stay in the client's own name)
+- **Process & FAQ** — how a project runs, what it costs, what happens after you send a message
+- **CV** — a printable CV page at [/cv/](https://sosalarab.github.io/cv/)
+- **Contact** — a form that composes a WhatsApp or email message, plus direct LinkedIn and GitHub links
 
-- In `index.html`, change the `og:image` line to the full address
-  `https://sosalarab.github.io/umar-portfolio-og-light.png` so shared
-  links show the designed preview card. (There is a comment in the file
-  marking the exact line.)
-- Photos and project images are embedded inside `index.html`. To change
-  one, the easy route is the full-stack version's admin panel; on this
-  static copy, ask Muse to swap the image and re-upload the file.
+## How it's built
 
-## The full version
+- `index.html` + `style.css` + `script.js` — the main page, split for maintainability
+- `cv/index.html` and `card/index.html` — self-contained sub-pages
+- Images embedded as WebP to keep the page light (258KB total)
+- Dark and light modes, mobile-first, scroll-triggered text animations
+- Cloudflare Web Analytics for privacy-friendly visit counts
+- Verified in Google Search Console, with sitemap and structured data (ProfessionalService)
 
-The database version (admin panel, message inbox, email alerts) is the
-`umar-portfolio-v3.2-xampp.zip` package — it needs PHP hosting
-(XAMPP locally, or a real host when you deploy for clients).
+## The other version
+
+A full-stack edition of this portfolio (PHP + MySQL, admin dashboard, database-driven projects and messages) runs locally for development. This repository is the static edition, hosted free on GitHub Pages — it is the one clients see.
+
+## Contact
+
+- WhatsApp: [+234 813 500 6380](https://wa.me/2348135006380)
+- Email: sosalarab2006@gmail.com
+- LinkedIn: [linkedin.com/in/umar-sosal](https://www.linkedin.com/in/umar-sosal/)
