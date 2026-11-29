@@ -153,8 +153,8 @@ section h2,.sec-row h2{font-size:clamp(2.1rem,4vw,3.5rem);font-weight:800;letter
 .panel form{display:grid;gap:var(--s2)}
 .panel form h3{font-size:1.05rem;font-weight:800;margin-bottom:2px}
 .panel label{font-size:.85rem;color:var(--panel-2);display:grid;gap:6px}
-.panel input,.panel textarea{background:transparent;border:1px solid var(--panel-line);border-radius:var(--r-md);padding:12px 14px;color:var(--panel-ink);font-family:var(--font);font-size:1rem;width:100%}
-.panel input:focus,.panel textarea:focus{outline:2px solid var(--accent-bright);outline-offset:1px}
+.panel input,.panel textarea,.panel select{background:transparent;border:1px solid var(--panel-line);border-radius:var(--r-md);padding:12px 14px;color:var(--panel-ink);font-family:var(--font);font-size:1rem;width:100%}
+.panel input:focus,.panel textarea:focus,.panel select:focus{outline:2px solid var(--accent-bright);outline-offset:1px}
 .spinner{width:15px;height:15px;border-radius:50%;border:2px solid color-mix(in srgb,var(--panel) 30%,transparent);border-top-color:var(--panel);animation:spin .7s linear infinite;display:inline-block}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes successPulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent-bright) 55%,transparent)}100%{box-shadow:0 0 0 16px transparent}}
@@ -188,3 +188,13 @@ html[data-theme="dark"] .shiny-h{--shine-band:#FFFFFF}
 
 .svc-card .price{font-family:Manrope,sans-serif;font-weight:800;font-size:1.75rem;letter-spacing:-.02em;margin:4px 0 10px}
 .svc-card .price small{font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:600;color:var(--ink-2);letter-spacing:0}
+
+.panel select option{color:#141814;background:#fff}
+.faq-list{margin-top:var(--s3)}
+.faq-item{border-top:1px solid var(--line);padding:20px 0}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-item summary{font-family:Manrope,sans-serif;font-weight:700;font-size:1.05rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';color:var(--accent);font-weight:800}
+.faq-item[open ] summary::after{content:'\2013'}
+.faq-item p{color:var(--ink-2);margin-top:10px;max-width:65ch}

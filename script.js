@@ -45,17 +45,20 @@ form.addEventListener('submit', e => {
   const data = new FormData(form);
   const lines = ['New message from my portfolio site:', '', 'Name: ' + data.get('name'), 'Email: ' + data.get('email')];
   if (data.get('subject')) lines.push('Subject: ' + data.get('subject'));
+  lines.push('Project type: ' + data.get('ptype'));
+  lines.push('Budget: ' + data.get('budget'));
   lines.push('', data.get('msg'));
   window.open('https://wa.me/2348135006380?text=' + encodeURIComponent(lines.join('\n')), '_blank');
-  document.getElementById('emailInstead').addEventListener('click', ev => {
-    ev.preventDefault();
-    const d2 = new FormData(form);
-    const l2 = ['Name: ' + d2.get('name'), 'Email: ' + d2.get('email'), '', d2.get('msg')];
-    const subj = d2.get('subject') || 'New message from your portfolio site';
-    window.location.href = 'mailto:sosalarab2006@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(l2.join('\n'));
-  });
   sendBtn.classList.remove('pulsed'); void sendBtn.offsetWidth; sendBtn.classList.add('pulsed');
   note.textContent = 'WhatsApp opened with your message ready — just press send there. Rather email? sosalarab2006@gmail.com';
+});
+
+document.getElementById('emailInstead').addEventListener('click', ev => {
+  ev.preventDefault();
+  const d2 = new FormData(form);
+  const l2 = ['Name: ' + d2.get('name'), 'Email: ' + d2.get('email'), 'Project type: ' + d2.get('ptype'), 'Budget: ' + d2.get('budget'), '', d2.get('msg')];
+  const subj = d2.get('subject') || 'New message from your portfolio site';
+  window.location.href = 'mailto:sosalarab2006@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(l2.join('\n'));
 });
 
 // Text animations — Blur (hero), Fold (Work), Split (Services), Scroll Reveal (About)
