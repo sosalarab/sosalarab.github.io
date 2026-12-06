@@ -66,6 +66,10 @@
     border-radius:18px; padding:12px 14px;
     font-size:.83rem; line-height:1.45; font-weight:500;
     animation:floaty 6s ease-in-out infinite;
+    /* Frosted backing (added 6 Dec 2026): since the progressive blur/melt
+       came off, the chip sits over the dark jacket — this light wash keeps
+       the glass refraction visible but gives the text a readable surface. */
+    background:linear-gradient(135deg, rgba(255,255,255,.80), rgba(255,255,255,.64) 55%, rgba(255,255,255,.56));
     border-color:rgba(255,255,255,.7);
     box-shadow:
       inset 0 1px 0 rgba(255,255,255,.9),
