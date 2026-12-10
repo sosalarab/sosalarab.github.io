@@ -32,7 +32,8 @@ if (finePointer && pbox) {
 }
 
 document.querySelectorAll('.proj').forEach(card => {
-  card.addEventListener('click', () => {
+  card.addEventListener('click', (e) => {
+    if (e.target.closest('a')) return;
     const wasOpen = card.classList.contains('expanded');
     document.querySelectorAll('.proj.expanded').forEach(c => c.classList.remove('expanded'));
     if (!wasOpen) card.classList.add('expanded');
